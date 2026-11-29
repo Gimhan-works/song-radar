@@ -1,81 +1,103 @@
 {
-  "generated_at": "2026-11-29T00:23:59.993841+00:00",
+  "generated_at": "2026-11-29T08:34:19.490317+00:00",
   "window_hours": 5.0,
   "regions": [
     "US"
   ],
   "songs": [
     {
-      "id": "ocFuc7ofQBg",
-      "title": "MegaR - ¿CUÁL ES TU TIPO DE MUJER?",
-      "channel": "MegaR",
-      "url": "https://www.youtube.com/watch?v=ocFuc7ofQBg",
-      "thumbnail": "https://i.ytimg.com/vi/ocFuc7ofQBg/mqdefault.jpg",
-      "age_min": 264,
-      "views": 71257,
-      "likes": 8832,
-      "comments": 981,
-      "subs": 825000,
-      "views_per_hour": 16204,
+      "id": "cvLa3m97kOk",
+      "title": "Kaaval Mizhiye - Lyric Video | Athimanoharam | Mohanlal | Tharun Moorthy | Ashiq Usman | Jakes Bejoy",
+      "channel": "Sony Music Malayalam",
+      "url": "https://www.youtube.com/watch?v=cvLa3m97kOk",
+      "thumbnail": "https://i.ytimg.com/vi/cvLa3m97kOk/mqdefault.jpg",
+      "age_min": 244,
+      "views": 201526,
+      "likes": 12102,
+      "comments": 951,
+      "subs": 2940000,
+      "views_per_hour": 49618,
       "acceleration": null,
-      "karaoke_count": 0,
-      "karaoke_links": [],
-      "opportunity": 69.5,
-      "score": 69.5
+      "karaoke_count": 1,
+      "karaoke_links": [
+        {
+          "id": "a9UONsWtSVU",
+          "title": "Kaaval Mizhiye Karaoke - Athimanoharam - Full Karaoke link in description |Mohanlal | MeeraJasmine|",
+          "url": "https://www.youtube.com/watch?v=a9UONsWtSVU"
+        }
+      ],
+      "opportunity": 62.5,
+      "score": 74.7
     },
     {
-      "id": "SOA00bBUcu4",
-      "title": "All-In | Hakari Kinji (Jujutsu Kaisen) | Neko",
-      "channel": "Neko",
-      "url": "https://www.youtube.com/watch?v=SOA00bBUcu4",
-      "thumbnail": "https://i.ytimg.com/vi/SOA00bBUcu4/mqdefault.jpg",
-      "age_min": 204,
-      "views": 21479,
-      "likes": 3516,
-      "comments": 147,
-      "subs": 181000,
-      "views_per_hour": 6322,
+      "id": "TlCi6Aplq_M",
+      "title": "#Video | शहर में बाज | Sahar Mey Baaj | #Sanjay Yaduvanshi #Shilpi Raaj | Official Video |",
+      "channel": "Sanjay Sultanpuriya ",
+      "url": "https://www.youtube.com/watch?v=TlCi6Aplq_M",
+      "thumbnail": "https://i.ytimg.com/vi/TlCi6Aplq_M/mqdefault.jpg",
+      "age_min": 164,
+      "views": 16836,
+      "likes": 5166,
+      "comments": 845,
+      "subs": 1720000,
+      "views_per_hour": 6176,
       "acceleration": null,
-      "karaoke_count": 0,
-      "karaoke_links": [],
-      "opportunity": 66.5,
-      "score": 66.5
+      "karaoke_count": 25,
+      "karaoke_links": [
+        {
+          "id": "O4mchI9UJL0",
+          "title": "Bài Ca Kỷ Niệm Karaoke Tone Nam ( Dm ) Beat Mới | Karaoke Lâm Organ",
+          "url": "https://www.youtube.com/watch?v=O4mchI9UJL0"
+        },
+        {
+          "id": "_1K5CzAHygU",
+          "title": "Faithfully - Journey (4K HD Karaoke) @singitloudkaraoke",
+          "url": "https://www.youtube.com/watch?v=_1K5CzAHygU"
+        },
+        {
+          "id": "sTq7JuUvToU",
+          "title": "Sa Kuko Ng Agila (Freddie Aguilar) - karaoke",
+          "url": "https://www.youtube.com/watch?v=sTq7JuUvToU"
+        }
+      ],
+      "opportunity": 18.7,
+      "score": 72.4
     },
     {
-      "id": "DyWPIQVNzo0",
-      "title": " נועה - החדר הקר – קליפ רשמי | סיפור על אהבה ומאבק נפשי | מילים: אפרת טלר | לחן: אריק ברדה",
-      "channel": "קהילת קולות הנפש",
-      "url": "https://www.youtube.com/watch?v=DyWPIQVNzo0",
-      "thumbnail": "https://i.ytimg.com/vi/DyWPIQVNzo0/mqdefault.jpg",
-      "age_min": 235,
-      "views": 22676,
-      "likes": 4593,
-      "comments": 22,
-      "subs": 222000,
-      "views_per_hour": 5791,
+      "id": "qaIJRJiki-g",
+      "title": "🚨 ¡AMÉRICA 0-2 RAYADOS! ¡ELIMINACIÓN AZULCREMA Y ALMADA QUEDA EN LA CUERDA FLOJA!",
+      "channel": "Goutam Music Hardoi",
+      "url": "https://www.youtube.com/watch?v=qaIJRJiki-g",
+      "thumbnail": "https://i.ytimg.com/vi/qaIJRJiki-g/mqdefault.jpg",
+      "age_min": 188,
+      "views": 15510,
+      "likes": 269,
+      "comments": 50,
+      "subs": 87900,
+      "views_per_hour": 4956,
       "acceleration": null,
       "karaoke_count": 0,
       "karaoke_links": [],
-      "opportunity": 59.9,
-      "score": 59.9
+      "opportunity": 58.4,
+      "score": 58.4
     },
     {
-      "id": "7Qn_jn3iEAQ",
-      "title": "KAWTAR SAMIH- الزوجة لي كتمناها اي عدوزة 😂",
-      "channel": "Moroccan Vlogger",
-      "url": "https://www.youtube.com/watch?v=7Qn_jn3iEAQ",
-      "thumbnail": "https://i.ytimg.com/vi/7Qn_jn3iEAQ/mqdefault.jpg",
-      "age_min": 196,
-      "views": 26283,
-      "likes": 1011,
-      "comments": 17,
-      "subs": 671000,
-      "views_per_hour": 8050,
+      "id": "RMtsn_HdFY0",
+      "title": "Raabta: Lambiyaan Si Judaiyaan 8K Video Song | Arijit Singh | Sushant Rajput | Kriti Sanon",
+      "channel": "T-Series",
+      "url": "https://www.youtube.com/watch?v=RMtsn_HdFY0",
+      "thumbnail": "https://i.ytimg.com/vi/RMtsn_HdFY0/mqdefault.jpg",
+      "age_min": 184,
+      "views": 22277,
+      "likes": 1120,
+      "comments": 67,
+      "subs": 317000000,
+      "views_per_hour": 7272,
       "acceleration": null,
       "karaoke_count": 0,
       "karaoke_links": [],
-      "opportunity": 56.1,
-      "score": 56.1
+      "opportunity": 57.8,
+      "score": 57.8
     }
   ]
 }
