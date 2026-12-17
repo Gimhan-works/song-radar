@@ -1,69 +1,103 @@
 {
-  "generated_at": "2026-12-17T00:50:56.068210+00:00",
+  "generated_at": "2026-12-17T07:01:40.835926+00:00",
   "window_hours": 5.0,
   "regions": [
     "US"
   ],
   "songs": [
     {
-      "id": "yWNPs-LdYhs",
-      "title": "FattMack - Come See Me [Official Music Video]",
-      "channel": "FattMack",
-      "url": "https://www.youtube.com/watch?v=yWNPs-LdYhs",
-      "thumbnail": "https://i.ytimg.com/vi/yWNPs-LdYhs/mqdefault.jpg",
-      "age_min": 231,
-      "views": 26944,
-      "likes": 3162,
-      "comments": 249,
-      "subs": 390000,
-      "views_per_hour": 7008,
+      "id": "yiCVIT5q3Uw",
+      "title": "Stray Kids \"Irreplaceable\" M/V",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+      "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/mqdefault.jpg",
+      "age_min": 122,
+      "views": 201798,
+      "likes": 94115,
+      "comments": 8634,
+      "subs": 32300000,
+      "views_per_hour": 99543,
       "acceleration": null,
-      "karaoke_count": 1,
+      "karaoke_count": 2,
       "karaoke_links": [
         {
-          "id": "qegoUTqCrsU",
-          "title": "FattMack - Come See Me [Official Instrumental",
-          "url": "https://www.youtube.com/watch?v=qegoUTqCrsU"
+          "id": "mTd51KX_eYc",
+          "title": "Stray Kids — Irreplaceable | Clean Instrumental (Inst.) / Karaoke",
+          "url": "https://www.youtube.com/watch?v=mTd51KX_eYc"
+        },
+        {
+          "id": "X5CN8gdp1gU",
+          "title": "Stray Kids-Irreplaceable [Instrumental]",
+          "url": "https://www.youtube.com/watch?v=X5CN8gdp1gU"
         }
       ],
-      "opportunity": 56.7,
-      "score": 67.9
+      "opportunity": 51.4,
+      "score": 75.4
     },
     {
-      "id": "nuDu9BxCoQA",
-      "title": "Rosa Live  (Video Oficial)- Daddy Yankee",
-      "channel": "Daddy Yankee",
-      "url": "https://www.youtube.com/watch?v=nuDu9BxCoQA",
-      "thumbnail": "https://i.ytimg.com/vi/nuDu9BxCoQA/mqdefault.jpg",
-      "age_min": 51,
-      "views": 13370,
-      "likes": 4135,
-      "comments": 745,
-      "subs": 41900000,
-      "views_per_hour": 15810,
+      "id": "6qz_nkDlcQo",
+      "title": "Irreplaceable",
+      "channel": "Stray Kids - Topic",
+      "url": "https://www.youtube.com/watch?v=6qz_nkDlcQo",
+      "thumbnail": "https://i.ytimg.com/vi/6qz_nkDlcQo/mqdefault.jpg",
+      "age_min": 119,
+      "views": 10336,
+      "likes": 4356,
+      "comments": 300,
+      "subs": 71500,
+      "views_per_hour": 5221,
+      "acceleration": null,
+      "karaoke_count": 2,
+      "karaoke_links": [
+        {
+          "id": "mTd51KX_eYc",
+          "title": "Stray Kids — Irreplaceable | Clean Instrumental (Inst.) / Karaoke",
+          "url": "https://www.youtube.com/watch?v=mTd51KX_eYc"
+        },
+        {
+          "id": "X5CN8gdp1gU",
+          "title": "Stray Kids-Irreplaceable [Instrumental]",
+          "url": "https://www.youtube.com/watch?v=X5CN8gdp1gU"
+        }
+      ],
+      "opportunity": 47.4,
+      "score": 69.9
+    },
+    {
+      "id": "XFG9xjrq4EE",
+      "title": "EETHA: Tu Hai Maya (Video) Shreya Ghoshal, Ajay-Atul | Shraddha Kapoor| Eetha Climax Song |Amitabh B",
+      "channel": "Universal Music India",
+      "url": "https://www.youtube.com/watch?v=XFG9xjrq4EE",
+      "thumbnail": "https://i.ytimg.com/vi/XFG9xjrq4EE/mqdefault.jpg",
+      "age_min": 91,
+      "views": 12702,
+      "likes": 1198,
+      "comments": 124,
+      "subs": 17000000,
+      "views_per_hour": 8332,
       "acceleration": null,
       "karaoke_count": 0,
       "karaoke_links": [],
-      "opportunity": 64.5,
-      "score": 64.5
+      "opportunity": 62.7,
+      "score": 62.7
     },
     {
-      "id": "0yjVH2Fwzj8",
-      "title": "Hicimos un MOVISTAR ARENA",
-      "channel": "K4OS",
-      "url": "https://www.youtube.com/watch?v=0yjVH2Fwzj8",
-      "thumbnail": "https://i.ytimg.com/vi/0yjVH2Fwzj8/mqdefault.jpg",
-      "age_min": 158,
-      "views": 20771,
-      "likes": 4522,
-      "comments": 455,
-      "subs": 993000,
-      "views_per_hour": 7874,
+      "id": "DL3Ja7FZMwQ",
+      "title": "Meow Meow Billi Karti | Hindi Rhyme For Kids | म्याऊ म्याऊ | Balgeet In Hindi |",
+      "channel": "Ummapati Kids",
+      "url": "https://www.youtube.com/watch?v=DL3Ja7FZMwQ",
+      "thumbnail": "https://i.ytimg.com/vi/DL3Ja7FZMwQ/mqdefault.jpg",
+      "age_min": 242,
+      "views": 40035,
+      "likes": 340,
+      "comments": 0,
+      "subs": 76200,
+      "views_per_hour": 9946,
       "acceleration": null,
       "karaoke_count": 0,
       "karaoke_links": [],
-      "opportunity": 64.1,
-      "score": 64.1
+      "opportunity": 57.5,
+      "score": 57.5
     }
   ]
 }
