@@ -1,27 +1,77 @@
 {
-  "generated_at": "2026-12-27T23:39:22.808314+00:00",
+  "generated_at": "2026-12-28T05:53:48.674404+00:00",
   "window_hours": 5.0,
   "regions": [
     "US"
   ],
   "songs": [
     {
-      "id": "WPGeo8P7rBQ",
-      "title": "Getting the Band Back Together | Thanks for a Great 2026 from Thomann",
-      "channel": "Thomann's Guitars & Basses",
-      "url": "https://www.youtube.com/watch?v=WPGeo8P7rBQ",
-      "thumbnail": "https://i.ytimg.com/vi/WPGeo8P7rBQ/mqdefault.jpg",
-      "age_min": 264,
-      "views": 24055,
-      "likes": 2446,
-      "comments": 287,
-      "subs": 508000,
-      "views_per_hour": 5463,
+      "id": "ZbUkrcLR3_I",
+      "title": "#Video | दिल्ली तिहाड़ में | #RaushanRohi | #SrishtiBharti | Delhi Tihar Me | New Rangdari Song 2027",
+      "channel": "Vedshakti Entertainment",
+      "url": "https://www.youtube.com/watch?v=ZbUkrcLR3_I",
+      "thumbnail": "https://i.ytimg.com/vi/ZbUkrcLR3_I/mqdefault.jpg",
+      "age_min": 293,
+      "views": 80879,
+      "likes": 7333,
+      "comments": 342,
+      "subs": 492000,
+      "views_per_hour": 16544,
       "acceleration": null,
-      "karaoke_count": 0,
-      "karaoke_links": [],
-      "opportunity": 64.4,
-      "score": 64.4
+      "karaoke_count": 24,
+      "karaoke_links": [
+        {
+          "id": "HNuJWIvdFlM",
+          "title": "Karaoke Chân Quê Tone Nữ Nhạc Sống gia huy karaoke",
+          "url": "https://www.youtube.com/watch?v=HNuJWIvdFlM"
+        },
+        {
+          "id": "thPQd7DpEkI",
+          "title": "CHUYỂN ĐỘNG 12H 28/12: Thâm nhập góc khuất karaoke &quot;đào&quot; nam | Sự thật clip ném bóng vào tàu hỏa",
+          "url": "https://www.youtube.com/watch?v=thPQd7DpEkI"
+        },
+        {
+          "id": "dgx5gfVuJVI",
+          "title": "KATAKAN SEJUJURNYA || KARAOKE || NADA WANITA || CHRISTINE PANJAITAN [B = DO] ",
+          "url": "https://www.youtube.com/watch?v=dgx5gfVuJVI"
+        }
+      ],
+      "opportunity": 20.9,
+      "score": 79.8
+    },
+    {
+      "id": "L-9K7un5l-4",
+      "title": "#Video | अंगूरी में पेनहले बानी | #Pramod Premi Yadav | Anguri Me Penhale Bani | New Bhojpuri Song",
+      "channel": "Pramod Premi Entertainment",
+      "url": "https://www.youtube.com/watch?v=L-9K7un5l-4",
+      "thumbnail": "https://i.ytimg.com/vi/L-9K7un5l-4/mqdefault.jpg",
+      "age_min": 264,
+      "views": 79306,
+      "likes": 7466,
+      "comments": 582,
+      "subs": 6220000,
+      "views_per_hour": 18045,
+      "acceleration": null,
+      "karaoke_count": 24,
+      "karaoke_links": [
+        {
+          "id": "HNuJWIvdFlM",
+          "title": "Karaoke Chân Quê Tone Nữ Nhạc Sống gia huy karaoke",
+          "url": "https://www.youtube.com/watch?v=HNuJWIvdFlM"
+        },
+        {
+          "id": "37dixt4fcE8",
+          "title": "DASI DAN GINCU - RHOMA IRAMA (Karaoke Nada Pria) ",
+          "url": "https://www.youtube.com/watch?v=37dixt4fcE8"
+        },
+        {
+          "id": "8x1c1SSBwZo",
+          "title": "Best Warm-Ups for Karaoke!",
+          "url": "https://www.youtube.com/watch?v=8x1c1SSBwZo"
+        }
+      ],
+      "opportunity": 20.1,
+      "score": 76.9
     }
   ]
 }
