@@ -1,8 +1,81 @@
 {
-  "generated_at": "2026-12-31T22:35:05.728038+00:00",
+  "generated_at": "2027-01-01T03:41:35.102589+00:00",
   "window_hours": 5.0,
   "regions": [
     "US"
   ],
-  "songs": []
+  "songs": [
+    {
+      "id": "KBgDs_3RQDw",
+      "title": "Bésame - Amor Rebelde (Video Oficial)❤️‍🔥",
+      "channel": "Amor Rebelde",
+      "url": "https://www.youtube.com/watch?v=KBgDs_3RQDw",
+      "thumbnail": "https://i.ytimg.com/vi/KBgDs_3RQDw/mqdefault.jpg",
+      "age_min": 281,
+      "views": 112385,
+      "likes": 14622,
+      "comments": 3146,
+      "subs": 82300,
+      "views_per_hour": 23958,
+      "acceleration": null,
+      "karaoke_count": 0,
+      "karaoke_links": [],
+      "opportunity": 76.9,
+      "score": 76.9
+    },
+    {
+      "id": "G4mICMctxxg",
+      "title": "O Maior Rei | Bojji (Ousama Ranking) | Enygma",
+      "channel": "Enygma",
+      "url": "https://www.youtube.com/watch?v=G4mICMctxxg",
+      "thumbnail": "https://i.ytimg.com/vi/G4mICMctxxg/mqdefault.jpg",
+      "age_min": 251,
+      "views": 74030,
+      "likes": 9422,
+      "comments": 627,
+      "subs": 1050000,
+      "views_per_hour": 17665,
+      "acceleration": null,
+      "karaoke_count": 0,
+      "karaoke_links": [],
+      "opportunity": 69.4,
+      "score": 69.4
+    },
+    {
+      "id": "YvvI8BaJgVw",
+      "title": "BABY GANG ❌ CHIMBALA ❌ ROBERTO FERRANTE - DISCOTECA (Official Video)",
+      "channel": "Baby Gang",
+      "url": "https://www.youtube.com/watch?v=YvvI8BaJgVw",
+      "thumbnail": "https://i.ytimg.com/vi/YvvI8BaJgVw/mqdefault.jpg",
+      "age_min": 221,
+      "views": 164237,
+      "likes": 1884,
+      "comments": 270,
+      "subs": 2980000,
+      "views_per_hour": 44514,
+      "acceleration": null,
+      "karaoke_count": 0,
+      "karaoke_links": [],
+      "opportunity": 61.1,
+      "score": 61.1
+    },
+    {
+      "id": "4Aqi01tKmk4",
+      "title": "DesaKTa2 x El Negro Tecla // Ahi Ahi (En Vivo)",
+      "channel": "DesaKTa2 🤟🏼 ",
+      "url": "https://www.youtube.com/watch?v=4Aqi01tKmk4",
+      "thumbnail": "https://i.ytimg.com/vi/4Aqi01tKmk4/mqdefault.jpg",
+      "age_min": 281,
+      "views": 36815,
+      "likes": 840,
+      "comments": 27,
+      "subs": 402000,
+      "views_per_hour": 7849,
+      "acceleration": null,
+      "karaoke_count": 0,
+      "karaoke_links": [],
+      "opportunity": 55.9,
+      "score": 55.9
+    }
+  ]
 }
